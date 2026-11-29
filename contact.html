@@ -9,6 +9,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
   <link rel="stylesheet" href="style.css?v=tm1">
+  <style>
+    /* The OSTERA logo badge, as on Home. */
+    .tile .t-logo { display: inline-flex; align-self: flex-start; margin-bottom: 8px; }
+    .tile .t-logo img { display: block; height: 100%; width: auto; }
+    .tile .t-logo.dark { height: 38px; padding: 7px 12px; border-radius: 8px; background: #14394e; box-sizing: border-box; }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -21,7 +27,7 @@
         <ul>
         <!-- NAV:start -->
           <li><a href="index.html">Home</a></li>
-          <li><a href="https://github.com/CNSCP/specification">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/work-items/cnscp/">Specification</a></li>
           <li><a href="license/index.html">Legal</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html" class="active">Contact</a></li>
@@ -42,18 +48,24 @@
 
     <section class="section">
       <div class="wrap">
-        <div class="tiles two">
+        <div class="tiles">
           <div class="tile">
             <span class="t-icon">&#9993;&#65039;</span>
             <h3>Email</h3>
-            <p>Reach out with any questions or comments about CNS/CP.</p>
+            <p>Questions about CNS/CP, the Registry or this site. Comments on the specification itself go to the Working Group.</p>
             <div class="t-links"><a href="mailto:info@cnscp.io">info@cnscp.io</a></div>
+          </div>
+          <div class="tile">
+            <a class="t-logo dark" href="https://www.ostera.org"><img src="ostera-logo.webp" alt="OSTERA" /></a>
+            <h3>OSTERA Working Group</h3>
+            <p>The CNSCP Working Group at OSTERA is developing the specification. Taking part requires OSTERA membership. Anyone may comment once a draft reaches Public Review.</p>
+            <div class="t-links"><a href="https://wg.ostera.org/participate/">How to participate</a> <a href="https://ostera.org/membership/">Membership</a></div>
           </div>
           <div class="tile">
             <span class="t-icon">&#128025;</span>
             <h3>On GitHub</h3>
-            <p>The specification and related repositories are developed in the open.</p>
-            <div class="t-links"><a href="https://github.com/CNSCP">github.com/CNSCP</a></div>
+            <p>The Working Group&rsquo;s drafts are kept in OSTERA&rsquo;s repository. The Registry&rsquo;s code and the earlier specification texts are in the CNSCP organization.</p>
+            <div class="t-links"><a href="https://github.com/OSTERA-org-Working-Groups/cnscp/">OSTERA Working Group repo</a> <a href="https://github.com/CNSCP">github.com/CNSCP</a></div>
           </div>
         </div>
       </div>
@@ -80,7 +92,8 @@
       <div>
         <h4>Ecosystem</h4>
         <ul>
-          <li><a href="https://github.com/CNSCP/specification/blob/main/cnscp-2026-specification.md">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/work-items/cnscp/">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/">OSTERA Working Group</a></li>
           <li><a href="https://github.com/CNSCP">CNS/CP on GitHub</a></li>
           <li><a href="https://cp.cnscp.io">CP Registry</a></li>
           <li><a href="https://projectarete.io">Project Arete</a></li>

@@ -9,6 +9,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
   <link rel="stylesheet" href="style.css?v=tm1">
+  <style>
+    /* Home additions, in the site's own tokens. */
+    .tile .t-logo { display: inline-flex; align-self: flex-start; margin-bottom: 8px; }
+    .tile .t-logo img { display: block; height: 100%; width: auto; }
+    .tile .t-logo.dark { height: 38px; padding: 7px 12px; border-radius: 8px; background: #14394e; box-sizing: border-box; }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -21,7 +27,7 @@
         <ul>
         <!-- NAV:start -->
           <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="https://github.com/CNSCP/specification">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/work-items/cnscp/">Specification</a></li>
           <li><a href="license/index.html">Legal</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -34,12 +40,12 @@
   <main>
     <section class="hero">
       <div class="wrap">
-        <span class="eyebrow">An open standard &middot; Governed by public specifications</span>
+        <span class="eyebrow">An open specification &middot; On a standards track at OSTERA</span>
         <h1>Connectivity by name, contract, and context.</h1>
         <p class="lead">CNS/CP &mdash; the Connectivity Naming System using Connection Profiles &mdash; is an open standard for deciding whether two digital systems may connect, and on what terms. Systems connect by what they declare they can do, at named Contexts, under a Realm&rsquo;s published rules, rather than by address.</p>
         <p class="lede-note">Every Node declares itself <strong>Provider</strong> or <strong>Consumer</strong> of a Connection Profile &mdash; uniquely named like <span class="mono">cp:example.occupancy</span> &mdash; at a Context: a room, a vehicle, a service. Where two declarations fit, the Realm&rsquo;s Governor forms the Connection.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://github.com/CNSCP/specification/blob/main/cnscp-2026-specification.md">Read the specification</a>
+          <a class="btn btn-primary" href="https://wg.ostera.org/cnscp/work-items/cnscp/">Read the specification</a>
           <a class="btn btn-ghost" href="about.html">Learn how it works</a>
         </div>
       </div>
@@ -66,17 +72,23 @@
         <div class="card">
           <h2>A Governor at the heart of every Realm</h2>
           <p>Each Realm &mdash; a building, a fleet, a hospital &mdash; has one Governor. It holds the Realm&rsquo;s published rules and its Context Register, decides who is admitted, and forms every Connection. Given the same declarations, the same published rules and the same Profile versions, any conforming Governor forms the same Connections. Realms compose: a containing Realm sees a Node, not the Realm behind it.</p>
-          <p>CNS/CP is open: the specification is public, the Registry is public, and the reference implementation is open source under Apache&nbsp;2.0. Whether you are building, connecting, or governing digital systems, CNS/CP is your pathway to seamless integration and scalable value.</p>
+          <p>CNS/CP is open. The specification is being developed in public by a Working Group at OSTERA, the Registry is public, and the reference implementation is open source under Apache&nbsp;2.0. Anyone can read the draft, resolve a Profile, or run a Realm.</p>
         </div>
 
         <h2 style="margin-bottom:8px;">The ecosystem</h2>
-        <p class="section-intro">The specification, the registry of profiles, and a full reference implementation &mdash; all open.</p>
-        <div class="tiles">
+        <p class="section-intro">The specification, the Working Group developing it, the registry of Profiles, and a reference implementation. All open.</p>
+        <div class="tiles two">
           <div class="tile">
             <span class="t-icon">&#128220;</span>
             <h3>The Specification</h3>
-            <p>The formal CNS/CP specification, governed publicly for common standards and licensing.</p>
-            <div class="t-links"><a href="https://github.com/CNSCP/specification/blob/main/cnscp-2026-specification.md">Read it</a> <a href="https://github.com/CNSCP">GitHub</a></div>
+            <p>The current text is the OSTERA Working Group&rsquo;s latest draft of Version&nbsp;1.0. Earlier texts are kept on GitHub as history.</p>
+            <div class="t-links"><a href="https://wg.ostera.org/cnscp/work-items/cnscp/">Read it</a> <a href="https://github.com/CNSCP/specification">Earlier texts</a></div>
+          </div>
+          <div class="tile">
+            <a class="t-logo dark" href="https://www.ostera.org"><img src="ostera-logo.webp" alt="OSTERA" /></a>
+            <h3>OSTERA Working Group</h3>
+            <p>The CNSCP Working Group at OSTERA is developing the specification as an open standard. Taking part requires OSTERA membership. Anyone may comment once a draft reaches Public Review.</p>
+            <div class="t-links"><a href="https://wg.ostera.org/cnscp/">wg.ostera.org/cnscp</a> <a href="https://wg.ostera.org/participate/">How to participate</a></div>
           </div>
           <div class="tile">
             <span class="t-icon">&#128218;</span>
@@ -124,7 +136,8 @@
       <div>
         <h4>Ecosystem</h4>
         <ul>
-          <li><a href="https://github.com/CNSCP/specification/blob/main/cnscp-2026-specification.md">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/work-items/cnscp/">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/">OSTERA Working Group</a></li>
           <li><a href="https://github.com/CNSCP">CNS/CP on GitHub</a></li>
           <li><a href="https://cp.cnscp.io">CP Registry</a></li>
           <li><a href="https://projectarete.io">Project Arete</a></li>

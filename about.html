@@ -37,6 +37,10 @@
     .ex-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 6px; }
     @media (max-width: 900px) { .nots { grid-template-columns: 1fr; } }
     @media (max-width: 640px) { .layer { grid-template-columns: 1fr; gap: 2px; } .phase-label { margin: 22px 0 -24px; } }
+    /* The OSTERA logo badge, as on Home. */
+    .tile .t-logo { display: inline-flex; align-self: flex-start; margin-bottom: 8px; }
+    .tile .t-logo img { display: block; height: 100%; width: auto; }
+    .tile .t-logo.dark { height: 38px; padding: 7px 12px; border-radius: 8px; background: #14394e; box-sizing: border-box; }
   </style>
 </head>
 <body>
@@ -50,7 +54,7 @@
         <ul>
         <!-- NAV:start -->
           <li><a href="index.html">Home</a></li>
-          <li><a href="https://github.com/CNSCP/specification">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/work-items/cnscp/">Specification</a></li>
           <li><a href="license/index.html">Legal</a></li>
           <li><a href="about.html" class="active">About</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -84,7 +88,7 @@
     <section class="section">
       <div class="wrap">
         <h2>Where it sits</h2>
-        <p class="section-intro">CNS/CP is a connection layer between the application protocols systems already speak and the identity systems they already use. It relies on identity without checking credentials, and carries application traffic without reading it. <span class="ref">§3.1</span></p>
+        <p class="section-intro">CNS/CP is a connection layer between the application protocols systems already speak and the identity systems they already use. It relies on identity without checking credentials, and carries application traffic without reading it. <span class="ref">§5.6.1</span></p>
         <div class="layers" role="list" aria-label="Three layers">
           <div class="layer" role="listitem"><b>Application layer</b><span>What connected systems say to each other: BACnet, FHIR, MCP and the rest.</span></div>
           <div class="layer cnscp" role="listitem"><b>Connection layer · CNS/CP</b><span>Whether two systems may connect, and on what terms.</span></div>
@@ -99,12 +103,12 @@
         <p class="section-intro">The specification defines a small vocabulary and uses each word in one sense only. These four carry most of it.</p>
         <div class="tiles four">
           <div class="tile">
-            <div class="t-term">§4.2</div>
+            <div class="t-term">§3.3.2</div>
             <h3>Node</h3>
             <p>How a system takes part. A Node enrolls with an identity, asserts the Contexts it has standing at, and declares what it can do. Nothing about what runs behind it is visible.</p>
           </div>
           <div class="tile">
-            <div class="t-term">§4.3</div>
+            <div class="t-term">§3.3.3</div>
             <h3>Context</h3>
             <p>A name for something in the real or logical world: a room, a feeder, a vehicle, a service. It belongs to no Node. Two systems connect about a Context, not about each other's addresses.</p>
           </div>
@@ -114,7 +118,7 @@
             <p>A named, versioned contract, such as <span class="mono">cp:example.occupancy</span>. It has two roles, Provider and Consumer, and says exactly what may cross between them. Profiles are published once, in one Registry.</p>
           </div>
           <div class="tile">
-            <div class="t-term">§4.1</div>
+            <div class="t-term">§3.3.1</div>
             <h3>Realm and Governor</h3>
             <p>A Realm is the bounded region where Connections are formed: a building, a fleet, a hospital. Its Governor holds the Realm's published rules, decides who is admitted, and forms every Connection.</p>
           </div>
@@ -206,7 +210,7 @@
     <section class="section">
       <div class="wrap">
         <h2>What CNS/CP is not</h2>
-        <p class="section-intro">The specification says what must be true, not how it is achieved, and it is precise about what it leaves to others. <span class="ref">§2.2</span></p>
+        <p class="section-intro">The specification says what must be true, not how it is achieved, and it is precise about what it leaves to others. <span class="ref">§5.5</span></p>
         <ul class="nots">
           <li><b>Not an application protocol.</b> A Connection carries what its Profile declares. CNS/CP does not read or interpret it.</li>
           <li><b>Not an identity system.</b> A Realm names the identity it trusts and acts on the outcome. It never checks credentials itself.</li>
@@ -220,23 +224,27 @@
       <div class="wrap">
         <h2>Open, and on a standards track</h2>
         <p class="section-intro">One specification and one Profile namespace keep every implementation meaning the same thing by the same name.</p>
-        <div class="tiles four">
+        <div class="tiles two">
           <div class="tile">
+            <span class="t-icon">&#128220;</span>
             <h3>The Specification</h3>
-            <p>The 2026 revision, a working draft, published openly for comment.</p>
-            <div class="t-links"><a href="https://github.com/CNSCP/specification/blob/main/cnscp-2026-specification.md">Read it</a> <a href="https://github.com/CNSCP">GitHub</a></div>
+            <p>The current text is the OSTERA Working Group&rsquo;s latest draft of Version&nbsp;1.0. Earlier texts are kept on GitHub as history.</p>
+            <div class="t-links"><a href="https://wg.ostera.org/cnscp/work-items/cnscp/">Read it</a> <a href="https://github.com/CNSCP/specification">Earlier texts</a></div>
           </div>
           <div class="tile">
-            <h3>OSTERA</h3>
-            <p>The specification has been contributed to OSTERA, where a Working Group is taking it forward as an open standard.</p>
-            <div class="t-links"><a href="https://www.ostera.org">ostera.org</a></div>
+            <a class="t-logo dark" href="https://www.ostera.org"><img src="ostera-logo.webp" alt="OSTERA" /></a>
+            <h3>OSTERA Working Group</h3>
+            <p>The CNSCP Working Group at OSTERA is developing the specification as an open standard. Taking part requires OSTERA membership. Anyone may comment once a draft reaches Public Review.</p>
+            <div class="t-links"><a href="https://wg.ostera.org/cnscp/">wg.ostera.org/cnscp</a> <a href="https://wg.ostera.org/participate/">How to participate</a></div>
           </div>
           <div class="tile">
+            <span class="t-icon">&#128218;</span>
             <h3>CP Registry</h3>
             <p>Where Connection Profiles are registered and published, in one namespace.</p>
             <div class="t-links"><a href="https://cp.cnscp.io">cp.cnscp.io</a></div>
           </div>
           <div class="tile">
+            <span class="t-icon">&#129513;</span>
             <h3>Project Arete</h3>
             <p>The open-source reference implementation of CNS/CP.</p>
             <div class="t-links"><a href="https://projectarete.io">projectarete.io</a> <a href="https://github.com/project-arete">GitHub</a></div>
@@ -248,7 +256,7 @@
           <h2>Go deeper</h2>
           <p>The specification is the reference. The explainers show the same ideas working, one step at a time.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="https://github.com/CNSCP/specification/blob/main/cnscp-2026-specification.md">Read the specification</a>
+            <a class="btn btn-primary" href="https://wg.ostera.org/cnscp/work-items/cnscp/">Read the specification</a>
             <a class="btn btn-ghost" href="https://claude.ai/artifact/MhkhZ1cwRGHERtoq37sxQw">How a Connection forms</a>
           </div>
         </div>
@@ -276,7 +284,8 @@
       <div>
         <h4>Ecosystem</h4>
         <ul>
-          <li><a href="https://github.com/CNSCP/specification/blob/main/cnscp-2026-specification.md">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/work-items/cnscp/">Specification</a></li>
+          <li><a href="https://wg.ostera.org/cnscp/">OSTERA Working Group</a></li>
           <li><a href="https://github.com/CNSCP">CNS/CP on GitHub</a></li>
           <li><a href="https://cp.cnscp.io">CP Registry</a></li>
           <li><a href="https://projectarete.io">Project Arete</a></li>
